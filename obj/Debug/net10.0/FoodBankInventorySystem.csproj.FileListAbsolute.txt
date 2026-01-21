@@ -1,0 +1,14 @@
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/bin/Debug/net10.0/FoodBankInventorySystem
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/bin/Debug/net10.0/FoodBankInventorySystem.deps.json
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/bin/Debug/net10.0/FoodBankInventorySystem.runtimeconfig.json
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/bin/Debug/net10.0/FoodBankInventorySystem.dll
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/bin/Debug/net10.0/FoodBankInventorySystem.pdb
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/obj/Debug/net10.0/FoodBankInventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/obj/Debug/net10.0/FoodBankInventorySystem.AssemblyInfoInputs.cache
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/obj/Debug/net10.0/FoodBankInventorySystem.AssemblyInfo.cs
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/obj/Debug/net10.0/FoodBankInventorySystem.csproj.CoreCompileInputs.cache
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/obj/Debug/net10.0/FoodBankInventorySystem.dll
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/obj/Debug/net10.0/refint/FoodBankInventorySystem.dll
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/obj/Debug/net10.0/FoodBankInventorySystem.pdb
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/obj/Debug/net10.0/FoodBankInventorySystem.genruntimeconfig.cache
+/Users/mikelleburnett/RiderProjects/ConsoleApp6/obj/Debug/net10.0/ref/FoodBankInventorySystem.dll
